@@ -1,61 +1,56 @@
-# Persian writing skills for Claude
+# Persian (Farsi) Writing Skills for Claude Code
 
-Two Agent Skills that teach Claude to write Persian properly, split by register.
+This Claude Code plugin includes two Agent Skills for writing and editing Persian. Use the formal skill for administrative letters, reports, and technical documentation. Use the informal skill for everyday messages, casual email, and social posts.
 
-| Skill | For |
-|:--|:--|
-| `persian-formal` | Official letters (نامه اداری), reports, contracts, proposals, articles, bilingual business documents |
-| `persian-informal` | Chat messages, informal email, social posts, personal notes |
+<div dir="rtl">
 
-Both cover دستور خط (نیم‌فاصله and friends), Persian punctuation, numbers and dates, bilingual Persian/English handling, and right-aligned RTL markdown tables. The formal skill adds sentence structure, a word-choice table (می‌باشد → است, گردید → شد, گزارشات → گزارش‌ها …) and a نامه اداری skeleton. The informal skill adds شکسته‌نویسی rules (vowel shifts, verb and pronoun contractions, the ه-versus-ezāfe rule), a register matrix and before/after rewrites.
+افزونه‌ای برای نگارش و ویرایش فارسی در Claude Code، با دو مهارت برای متن‌های رسمی و حرفه‌ای و پیام‌های روزمره و خودمانی.
 
-## Example prompts
+</div>
 
-- «یک نامه اداری برای ریاست محترم اداره آب بنویس و درخواست بررسی قبض این ماه را مطرح کن.» (`persian-formal`)
-- «مستندات این API را به فارسی رسمی بازنویسی کن.» (`persian-formal`)
-- «به علی پیام بده که امشب نمی‌تونم بیام و فردا جبران می‌کنم.» (`persian-informal`)
-- «این ایمیل رسمی را خودمانی‌تر کن؛ برای یکی از همکاران نزدیکم است.» (`persian-informal`)
+| Skill | What it covers |
+| --- | --- |
+| [`persian-formal`](plugins/persian-writing/skills/persian-formal/SKILL.md) | Formal and technical writing, bilingual Persian–English documents, terminology, and a sample structure for an administrative letter (نامه‌ی اداری). |
+| [`persian-informal`](plugins/persian-writing/skills/persian-informal/SKILL.md) | Colloquial writing (شکسته‌نویسی), contractions, register choices, and before-and-after rewrites. |
+
+Both skills cover Persian spelling, the half-space (نیم‌فاصله, or ZWNJ), punctuation, numbers, and right-to-left (RTL) formatting.
 
 ## Install
 
-```shell
+In Claude Code, run:
+
+```text
 /plugin marketplace add mmgghh/persian-writing-skills
 /plugin install persian-writing@mg-skills
 ```
 
-Then write Persian as usual — Claude picks the register from the task. To force one:
+To try a local checkout, clone the repository and load the plugin directly:
 
-```shell
-/persian-writing:persian-formal
-/persian-writing:persian-informal
-```
-
-## Try before installing
-
-```bash
+```sh
+git clone https://github.com/mmgghh/persian-writing-skills.git
 claude --plugin-dir ./persian-writing-skills/plugins/persian-writing
 ```
 
-## House style choices
+## Quick start
 
-Persian orthography has live disagreements. Where one exists, these skills pick a side. If your house style differs, fork and edit the line — each is a single line.
+Describe the task in Persian or invoke a specific skill:
 
-1. **Ezāfe after final ه** is written `ه‌ی` (خانه‌ی من), not the فرهنگستان form خانهٔ من. Both are in use; the Academy form is the official one. Swap it if you publish somewhere that mandates دستور خط فارسی.
-2. **Supplementary comments go in parentheses**, not dashes — a formal-register preference, not a rule.
-3. **The technical-terms table** in `persian-formal` (توکن not نشانه, محیط عملیاتی not محیط تولید) is one author's termbase, included as a worked example. Replace it with your own.
+```text
+/persian-writing:persian-formal مستندات این رابط برنامه‌نویسی را به فارسی رسمی بازنویسی کن.
+/persian-writing:persian-informal یه پیام برای علی بنویس و بگو امشب نمی‌تونم بیام.
+```
 
-## Using these outside Claude Code
+Other prompts you can try:
 
-The `SKILL.md` files use the `when_to_use` frontmatter field, which is Claude Code only. To upload either skill to claude.ai or the Skills API, delete that line and fold its content into `description` — those paths accept only `name`, `description`, `license`, `compatibility`, `metadata`, and `allowed-tools`, and reject anything else with a hard error.
+- «یک نامه‌ی اداری برای اداره‌ی آب بنویس و درخواست بررسی قبض این ماه را مطرح کن.»
+- «این ایمیل رسمی رو برای یکی از همکارای نزدیکم خودمونی‌تر کن.»
 
-## What it does (and doesn't)
+## Style choices and portability
 
-The plugin is two plain-Markdown skills plus a manifest. It has no scripts, hooks, MCP servers or dependencies, makes no network calls, and doesn't collect, store or send any data. It only shapes how Claude words and formats Persian text; it doesn't give legal, financial or other professional advice.
+The formal skill uses `ه‌ی` for ezāfe after final `ه`. Use `هٔ` if your publisher follows the Academy standard. The skill also prefers parentheses for supplementary comments and includes sample terminology that you can adapt to your organization.
 
-## Support
+The plugin packages two Markdown skills and their metadata. If you adapt a skill for a host that expects [standard Agent Skills frontmatter](https://agentskills.io/specification), move the trigger guidance from Claude Code's `when_to_use` field into `description`.
 
-Questions, bugs and security concerns: [open an issue](https://github.com/mmgghh/persian-writing-skills/issues). If a skill doesn't kick in when you expect it to, invoke it by name with `/persian-writing:persian-formal` or `/persian-writing:persian-informal`.
+## Support and license
 
-## License
-
-MIT — see `LICENSE`.
+[Open an issue](https://github.com/mmgghh/persian-writing-skills/issues) for questions or bugs. The project is distributed under the [MIT License](LICENSE).
