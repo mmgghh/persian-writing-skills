@@ -54,3 +54,8 @@ The plugin packages two Markdown skills and their metadata. If you adapt a skill
 ## Support and license
 
 [Open an issue](https://github.com/mmgghh/persian-writing-skills/issues) for questions or bugs. The project is distributed under the [MIT License](LICENSE).
+
+
+## Find the skills in PersianSkills
+
+Both skills are listed in the [PersianSkills directory](https://persianskills.com/#skills). Use the installation steps above to load the full plugin in Claude Code.
