@@ -14,25 +14,24 @@ This is the standard register for professional and formal documents. Colloquial 
 
 - **SOV Order**: Persian is Subject-Object-Verb. Keep verbs at the end of the sentence. Shift them only for deliberate rhetorical emphasis.
 - **Conciseness & Sentence Length**: Limit sentences to ~25 words. Split multi-clause chains connected by verbose conjunctions (e.g., replace long «با توجه به اینکه … لذا …» chains with clear, distinct sentences).
-- **Active Voice Dominance**: Prefer the active voice. Use passive voice only when the agent is unknown or irrelevant—never as an artificial politeness device.
-  - *Incorrect:* «گزارش توسط تیم فنی آماده شد.»
-  - *Correct:* «تیم فنی گزارش را آماده کرد.»
+- **Active Voice Dominance**: Prefer the active voice. Use passive voice when the agent is unknown or irrelevant—not as an artificial politeness device. Name the actor when it makes responsibility clearer. For example, «تیم فنی گزارش را آماده کرد.» In a status update focused on the result, «گزارش آماده شد.» can be enough.
 - **Object Marker (`را`) Placement**: Keep `را` immediately following its direct object. Do not allow long modifiers or subordinate clauses to strand `را`.
   - *Incorrect:* «پیشنهادی که هفته گذشته مطرح شده بود را بررسی کردیم.»
   - *Correct:* «پیشنهاد مطرح‌شده در هفته گذشته را بررسی کردیم.»
-- **Paragraphing**: Focus on one topic per paragraph (3–5 sentences maximum).
+- Keep each paragraph focused on one topic.
 
 ---
 
 ## 2. Word Choice, Vocabulary & Anti-Calques
 
-### Word Replacement Matrix
-Avoid archaic, overly complex, or redundant administrative terminology:
+### Simpler wording in context
+
+Prefer familiar verbs and concrete wording. Use the table to review bureaucratic phrasing in the draft. Preserve a word when it carries a distinct meaning, as in «زمین به دور خورشید می‌گردد.»
 
 | به‌جای | بنویس |
 |---:|---:|
 | می‌باشد | است، هست |
-| گردید، گردیده است | شد، شده است |
+| گردید، گردیده است (به‌معنای شد، شده است) | شد، شده است |
 | نمودن (به‌جای فعل اصلی) | کردن |
 | توسطِ … انجام شد | … انجام داد |
 | مورد بررسی قرار گرفت | بررسی شد |
@@ -83,8 +82,7 @@ Use consistent translations for common software, engineering, and business terms
   - Keep prepositional `به` separate: `به تهران رفت`.
   - Prefix `به` in adverbs/adjectives takes ZWNJ: `به‌ویژه`, `به‌طور کلی`, `به‌جز`.
 - **Ezāfe on Silent `ه` (هٔ / ه‌ی)**:
-  - Write as `ه` + ZWNJ + `ی`: `خانه‌ی من`.
-  - The Academy standard `خانهٔ من` is equally valid for publishers/government requirements. **Do not mix both styles in the same document.** Never use a full space (`خانه ی من`).
+  - For words ending in silent ه that take the ezafe marker, prefer ه + ZWNJ + ی (خانه‌ی من) in general and technical writing. Although خانهٔ من (combining ه with ٔ, U+0654) is standard for traditional publishing, academic/official style guides, and government contexts, do not mix both styles in the same document. Never use a plain space (خانه ی من).
 - **Hamza in Loanwords**:
   - Arabic words ending in hamza drop the character in Persian compound forms: `املا`, `انشا`, `ابتدا` → `املای من`.
   - Arabic plural forms with hamza are written cleanly: `استثنائات`.
@@ -104,7 +102,7 @@ Use consistent translations for common software, engineering, and business terms
 - **Parentheses vs. Dashes**:
   - Supplementary, optional, or explanatory content goes in parentheses: `سود خالص (پس از کسر مالیات) ۱۲٪ افزایش یافت.`
   - Reserve em-dashes (`—`) for complete interjected clauses.
-  - Use short dashes (`-`) strictly for numeric or date ranges: `۱۳۹۸-۱۴۰۲`.
+  - Use short dashes (`-`) for numeric or date ranges: `۱۳۹۸-۱۴۰۲`.
 - **Semicolons (`؛`)**: Use to separate long related independent clauses or list items that already contain internal commas.
 - **Colons (`:`)**: Introduce lists, formal quotes, or explanations.
 - **Guillemets (`« »`)**: Enclose direct quotes, titles, and the first occurrence of a specialized technical term. Use `[ ]` only for editorial insertions inside quotes.
@@ -131,6 +129,7 @@ Use consistent translations for common software, engineering, and business terms
 
 ## 6. Markdown Formatting & RTL Layout
 
+- **Formatting for Readability**: Use headings, bold, lists, and tables where they help the reader find or compare information.
 - **Table Alignment**: Explicitly right-align every table column using `---:` in the separator row for all Persian content tables.
 - **Spacing**: Ensure a blank line precedes every list and follows every section heading.
 - **HTML Container**: For web/HTML output, wrap the document in `<div dir="rtl">` and apply CSS `direction: rtl; text-align: right;`.
@@ -141,10 +140,10 @@ Use consistent translations for common software, engineering, and business terms
 
 Follow the standard structure:
 1. Recipient title and honorific
-2. Salutation: `با سلام و احترام،` or `احتراماً،`
+2. Salutation: `با سلام و احترام؛`
 3. Primary purpose stated clearly in the first sentence (avoid burying requests under extended *ta'arof*)
 4. Body text: concise, one request per paragraph
-5. Formal closing: `با تشکر و احترام،`
+5. Formal closing: `با سپاس.`
 6. Sender identity: Name, Role, Date
 
 **Honorific Guidelines**:
@@ -158,7 +157,6 @@ Follow the standard structure:
 
 Before finalizing any document, run the following verification steps:
 - [ ] **ZWNJ Verification**: Check for accidental spaces in ` می ` and ` ها ` (replace with ZWNJ).
-- [ ] **Forbidden Words Check**: Confirm no instances of `می‌باشد`, `گردید`, `نمودن`, or `توسط` remain.
 - [ ] **Digit Check**: Ensure no Latin digits (`0-9`) appear in standard Persian prose.
 - [ ] **Letterform Check**: Ensure no Arabic `ي` or `ك` characters leaked into the text.
 - [ ] **RTL Table Alignment**: Verify all Markdown tables include right-alignment specifiers (`---:`).

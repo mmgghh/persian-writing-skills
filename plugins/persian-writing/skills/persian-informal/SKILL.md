@@ -6,7 +6,7 @@ when_to_use: Writing Persian text that is casual, friendly, conversational, or p
 
 # Informal Persian Writing (راهنمای نگارش فارسی گفتاری و خودمانی)
 
-Informal Persian is warm, direct, and spoken-sounding — but still orthographically sound. Writing casually reflects a spoken register, not an excuse for sloppy spelling or grammar.
+Informal Persian is warm, direct, and spoken-sounding — but still orthographically sound. Writing casually reflects a spoken register, not an excuse for sloppy spelling or grammar. Match the register to the reader, your relationship, and the purpose. A note to a friend can sound like conversation. A work chat can use everyday wording and still address the reader respectfully.
 
 ---
 
@@ -16,10 +16,10 @@ Informal Persian is warm, direct, and spoken-sounding — but still orthographic
 - **Flexible Word Order (جابه‌جایی ارکان جمله):** Spoken Persian frequently moves complements or adverbs after the main verb for emphasis or natural cadence:
   - *Spoken:* «رفتم خونه‌شون دیشب»
   - *Standard:* «دیشب رفتم خانه‌شان»
-- **Consistency of Address (تو / شما):** Pick either second-person singular (`تو`) or second-person plural (`شما`) and stick to it throughout the entire interaction.
+- **Consistency of Address (تو / شما):** Pick either second-person singular (`تو`) or second-person plural (`شما`) and stick to it throughout the entire interaction. Choose `تو` or `شما` based on the relationship.
 - **Avoid Administrative & Bureaucratic Jargon:** Completely eliminate bureaucratic opening or closing formulas (e.g., `احتراماً`, `خواهشمند است`, `مبذول`, `فوق‌الذکر`, `مقتضی`, `عطف به`, `پیرو`).
 - **Direct Requests:** Ask directly using spoken verbs rather than formal modal formulas:
-  - *Informal:* «می‌تونی تا فردا نگاش کنی؟»
+  - *Informal:* «می‌تونی تا فردا ببینیش؟»
   - *Formal:* «خواهشمند است تا فردا بررسی فرمایید.»
 - **Emojis:** Limit to 1–2 maximum per message, matching the context and user style.
 
@@ -27,14 +27,14 @@ Informal Persian is warm, direct, and spoken-sounding — but still orthographic
 
 ## 2. Colloquial Spelling Rules (شکسته‌نویسی)
 
-Colloquial breaking follows predictable phonological patterns. Keep spelling consistent within the same document or message.
+Apply familiar contractions selectively once the phrasing sounds conversational. The forms below are options. Choose forms that fit the audience and use them consistently through the message.
 
 ### A. Vowel Transformations (انتقال مصوت‌ها)
 - **`آ` / `ا` → `او` (`ân` / `âm` → `un` / `um` sound shift):**
   - خانه → خونه
   - نان → نون
   - آرامی → آرومی
-  - تهران → تهرون (In casual messaging; keep `تهران` if slightly formal/semi-casual)
+  - تهران → تهرون (An option in casual writing. Use `تهران` by default.)
   - می‌دانم → می‌دونم
 
 ### B. Verb & Pronoun Contractions (کوتاه‌سازی افعال و ضمایر)
@@ -99,6 +99,7 @@ Pronoun attachments join the word directly, with no ZWNJ: `کتابمون`, `ک�
   - Question mark: `؟`
   - Quotes: `« »`
 - Right-align all columns in Markdown tables containing Persian content using standard syntax (`---:`).
+- Use formatting when it helps the reader scan or act. In a list, work a short label into a single phrase or sentence. Rewrite «کتاب. تا جمعه بخون.» as «کتاب رو تا جمعه بخون.»
 
 ---
 
@@ -116,11 +117,20 @@ Pronoun attachments join the word directly, with no ZWNJ: `کتابمون`, `ک�
 
 ## 5. Examples & Transformations (نمونه‌های بازنویسی)
 
-### Example 1: Casual Slack/Telegram Message
-- ❌ **Incorrect / Mixed:** سلام آقای محمدی، من امروز نمی تونم بیام. لطفا فایل رو برام ایمیل کنید. با تشکر.
-- ❌ **Incorrect (Sloppy Ezafe & Arabic characters):** سلام علی جان. کتابه جدیدم رو دادم بهش، رسیـدم خونه زنگ میزنم.
-- ✅ **Correct Informal:** سلام علی جان! کتابِ جدیدم رو دادم بهش. رسیدم خونه بهت زنگ می‌زنم.
+- **Chat with a colleague**
 
-### Example 2: Friendly Follow-up Email
-- ❌ **Formal/Stiff:** احتراماً پیرو صحبت‌های قبلی، خواهشمند است فایل مربوطه را بررسی نموده و نتیجه را اعلام فرمایید.
-- ✅ **Natural Informal:** سلام وقتت بخیر! در ادامه صحبتامون، ممنون می‌شم این فایل رو یه نگاه بندازی و نظرت رو بهم بگی.
+    «سلام، می‌شه نسخه‌ی اصلاح‌شده رو تا فردا بفرستین؟»
+
+- **Message to a friend**
+
+    «می‌تونی نسخه‌ی اصلاح‌شده رو تا فردا بفرستی؟»
+
+- **Friendly follow-up email**
+
+    «سلام، وقتت بخیر. می‌تونی یه نگاه به این فایل بندازی و نظرت رو بهم بگی؟»
+
+## 6. Before sending
+
+- Cut filler openings, repeated thanks, and generic closings. Return the requested message without commentary about the writing process.
+- Check that the greeting, address, and spelling suit the relationship. Use a short sentence or a line break for an aside where that reads more smoothly than an em dash.
+- Preserve the author's meaning, level of certainty, and any verbatim quotations, names, code, commands, or other text that must stay exact.
